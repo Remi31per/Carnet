@@ -242,5 +242,347 @@
    "séré"
   ],
   "until": "jusqu'à épuisement du stock"
+ },
+ "m-brocoli": {
+  "store": "migros",
+  "name": "Brocolis",
+  "format": "500 g",
+  "price": 1.2,
+  "regular": 2.0,
+  "pct": 40,
+  "cat": "Fruits & légumes",
+  "keywords": [
+   "brocoli"
+  ],
+  "until": "jusqu'au mer. 02.12",
+  "condition": "Migros Vaud"
+ },
+ "m-tomates-cerises": {
+  "store": "migros",
+  "name": "Tomates cerises en branches",
+  "format": "500 g",
+  "price": 2.5,
+  "regular": 3.95,
+  "pct": 37,
+  "cat": "Fruits & légumes",
+  "keywords": [
+   "tomates cerises",
+   "tomates"
+  ],
+  "until": "jusqu'au mer. 02.12",
+  "condition": "Migros Vaud"
+ },
+ "m-pot-au-feu": {
+  "store": "migros",
+  "name": "Légumes pour pot-au-feu",
+  "format": "1 kg",
+  "price": 3.55,
+  "regular": 4.75,
+  "pct": 25,
+  "cat": "Fruits & légumes",
+  "keywords": [
+   "carottes",
+   "poireau",
+   "céleri",
+   "légumes"
+  ],
+  "until": "jusqu'au mer. 02.12",
+  "condition": "Migros Vaud"
+ },
+ "m-tortellonis": {
+  "store": "migros",
+  "name": "Tortellonis Anna's Best ricotta-épinards ou bœuf",
+  "format": "3 × 300 g",
+  "price": 7.9,
+  "regular": 11.85,
+  "pct": 33,
+  "cat": "Pâtes & riz",
+  "keywords": [
+   "tortellonis",
+   "raviolis"
+  ],
+  "until": "jusqu'au mer. 02.12",
+  "condition": "Migros Vaud"
+ },
+ "m-lasagnes": {
+  "store": "migros",
+  "name": "Feuilles à lasagnes Migros",
+  "format": "500 g",
+  "price": 1.2,
+  "regular": 1.5,
+  "pct": 20,
+  "cat": "Pâtes & riz",
+  "keywords": [
+   "lasagne",
+   "feuilles à lasagnes"
+  ],
+  "until": "jusqu'au mer. 02.12",
+  "condition": "Migros Vaud"
+ },
+ "m-gnocchi": {
+  "store": "migros",
+  "name": "Gnocchi de pommes de terre Garofalo",
+  "format": "500 g",
+  "price": 3.96,
+  "regular": 4.95,
+  "pct": 20,
+  "cat": "Pâtes & riz",
+  "keywords": [
+   "gnocchi"
+  ],
+  "until": "jusqu'au mer. 02.12",
+  "condition": "Migros Vaud"
+ },
+ "m-saumon-fume": {
+  "store": "migros",
+  "name": "Filet de dos de saumon fumé",
+  "format": "300 g",
+  "price": 11.9,
+  "regular": 19.9,
+  "pct": 40,
+  "cat": "Poisson",
+  "keywords": [
+   "saumon fumé"
+  ],
+  "until": "jusqu'au mer. 02.12",
+  "condition": "Migros Vaud"
+ },
+ "m-thon": {
+  "store": "migros",
+  "name": "Thon à l'huile d'olive",
+  "format": "6 × 140 g",
+  "price": 8.1,
+  "regular": 12.6,
+  "pct": 36,
+  "cat": "Poisson",
+  "keywords": [
+   "thon"
+  ],
+  "until": "jusqu'au mer. 02.12",
+  "condition": "Migros Vaud"
+ },
+ "m-poulet-croustillant": {
+  "store": "migros",
+  "name": "Poulet croustillant Don Pollo",
+  "format": "paquet",
+  "price": 11.6,
+  "regular": 19.4,
+  "pct": 40,
+  "cat": "Viande",
+  "keywords": [
+   "poulet pané",
+   "pané",
+   "nuggets"
+  ],
+  "until": "jusqu'au mer. 02.12",
+  "condition": "Migros Vaud"
+ },
+ "m-gruyere": {
+  "store": "migros",
+  "name": "Le Gruyère AOP",
+  "format": "au 100 g",
+  "price": 2.65,
+  "regular": 3.35,
+  "pct": 21,
+  "cat": "Fromages",
+  "keywords": [
+   "gruyère"
+  ],
+  "until": "jusqu'au mer. 02.12",
+  "condition": "Migros Vaud"
+ },
+ "m-reblochon": {
+  "store": "migros",
+  "name": "Reblochon de Moudon",
+  "format": "400 g",
+  "price": 7.9,
+  "regular": 10.0,
+  "pct": 21,
+  "cat": "Fromages",
+  "keywords": [
+   "reblochon"
+  ],
+  "until": "jusqu'au mer. 02.12",
+  "condition": "Migros Vaud"
+ },
+ "m-pain-sandwich": {
+  "store": "migros",
+  "name": "Pain à sandwich XL clair",
+  "format": "730 g",
+  "price": 2.7,
+  "regular": 3.4,
+  "pct": 21,
+  "cat": "Boulangerie",
+  "keywords": [
+   "pain toast",
+   "pain de mie"
+  ],
+  "until": "jusqu'au mer. 02.12",
+  "condition": "Migros Vaud"
+ },
+ "d-emmental": {
+  "store": "denner",
+  "name": "Emmentaler AOP",
+  "format": "au 100 g",
+  "price": 1.59,
+  "regular": 2.4,
+  "pct": 34,
+  "cat": "Fromages",
+  "keywords": [
+   "emmental",
+   "fromage râpé"
+  ],
+  "until": "jusqu'au mer. 02.12"
+ },
+ "d-spaetzle": {
+  "store": "denner",
+  "name": "Spätzle aux œufs Frisch & Fertig",
+  "format": "paquet",
+  "price": 2.95,
+  "regular": 5.0,
+  "pct": 41,
+  "cat": "Pâtes & riz",
+  "keywords": [
+   "spätzle"
+  ],
+  "until": "jusqu'au mer. 02.12"
+ },
+ "d-rosti": {
+  "store": "denner",
+  "name": "Rösti Hero Original",
+  "format": "500 g",
+  "price": 2.65,
+  "regular": 3.8,
+  "pct": 30,
+  "cat": "Épicerie",
+  "keywords": [
+   "rösti"
+  ],
+  "until": "jusqu'au mer. 02.12"
+ },
+ "d-pesto": {
+  "store": "denner",
+  "name": "Pesto alla genovese Barilla",
+  "format": "3 × 190 g",
+  "price": 8.0,
+  "regular": 11.7,
+  "pct": 32,
+  "cat": "Épicerie",
+  "keywords": [
+   "pesto"
+  ],
+  "until": "jusqu'au mer. 02.12"
+ },
+ "d-hokkaido": {
+  "store": "denner",
+  "name": "Courge Hokkaido IP-Suisse",
+  "format": "pièce",
+  "price": 1.95,
+  "regular": 2.85,
+  "pct": 32,
+  "cat": "Fruits & légumes",
+  "keywords": [
+   "courge",
+   "potiron"
+  ],
+  "until": "jusqu'au mer. 02.12"
+ },
+ "d-poires": {
+  "store": "denner",
+  "name": "Poires",
+  "format": "1 kg",
+  "price": 1.95,
+  "regular": 2.95,
+  "pct": 34,
+  "cat": "Fruits & légumes",
+  "keywords": [
+   "poires"
+  ],
+  "until": "jusqu'au mer. 02.12"
+ },
+ "d-iceberg": {
+  "store": "denner",
+  "name": "Laitue iceberg",
+  "format": "pièce",
+  "price": 1.5,
+  "regular": 2.0,
+  "pct": 25,
+  "cat": "Fruits & légumes",
+  "keywords": [
+   "salade",
+   "laitue"
+  ],
+  "until": "jusqu'au mer. 02.12"
+ },
+ "d-tomates-cerises": {
+  "store": "denner",
+  "name": "Tomates cerises en grappe",
+  "format": "500 g",
+  "price": 2.99,
+  "regular": 3.95,
+  "pct": 24,
+  "cat": "Fruits & légumes",
+  "keywords": [
+   "tomates cerises",
+   "tomates"
+  ],
+  "until": "jusqu'au mer. 02.12"
+ },
+ "d-jambon": {
+  "store": "denner",
+  "name": "Noix de jambon Fürstenländer",
+  "format": "au 100 g · Suisse",
+  "price": 1.59,
+  "regular": 2.15,
+  "pct": 26,
+  "cat": "Charcuterie",
+  "keywords": [
+   "jambon"
+  ],
+  "until": "jusqu'au mer. 02.12",
+  "origin": "Suisse"
+ },
+ "d-viande-grisons": {
+  "store": "denner",
+  "name": "Viande des Grisons Grischuna",
+  "format": "100 g · Suisse",
+  "price": 6.2,
+  "regular": 7.8,
+  "pct": 21,
+  "cat": "Charcuterie",
+  "keywords": [
+   "viande séchée",
+   "viande des grisons"
+  ],
+  "until": "jusqu'au mer. 02.12",
+  "origin": "Suisse"
+ },
+ "d-schueblig": {
+  "store": "denner",
+  "name": "Schüblig de Tannenberg",
+  "format": "paquet · Suisse",
+  "price": 9.9,
+  "regular": 16.9,
+  "pct": 41,
+  "cat": "Charcuterie",
+  "keywords": [
+   "saucisse",
+   "schüblig"
+  ],
+  "until": "jusqu'au mer. 02.12",
+  "origin": "Suisse"
+ },
+ "d-pizza": {
+  "store": "denner",
+  "name": "Pizza Casa di Mama Speciale Dr. Oetker",
+  "format": "2 × 415 g",
+  "price": 8.9,
+  "regular": 13.1,
+  "pct": 32,
+  "cat": "Épicerie",
+  "keywords": [
+   "pizza surgelée"
+  ],
+  "until": "jusqu'au mer. 02.12"
  }
 }
