@@ -2394,8 +2394,171 @@
   "completedBy": "claude",
   "updatedAt": "2026-11-01T01:15:00Z"
  },
- "c-poulet-tomates-cerises-tortiglioni": {
-  "title": "Poulet aux tomates cerises, tortiglioni et courgettes",
+ "c-poulet-coco-brocoli-riz": {
+  "title": "Poulet coco, brocoli et riz jasmin",
+  "source": "claude",
+  "type": "midi",
+  "servings": 4,
+  "prep": 10,
+  "cuisson": 20,
+  "time": "30 min",
+  "tags": [
+   "asiatique",
+   "thaï"
+  ],
+  "ingredients": [
+   {
+    "q": "600 g",
+    "n": "filet de poulet"
+   },
+   {
+    "q": "500 g",
+    "n": "brocoli"
+   },
+   {
+    "q": "2",
+    "n": "carottes"
+   },
+   {
+    "q": "2.5 dl",
+    "n": "lait de coco"
+   },
+   {
+    "q": "1 cs",
+    "n": "curry doux"
+   },
+   {
+    "q": "2 cs",
+    "n": "sauce soja"
+   },
+   {
+    "q": "250 g",
+    "n": "riz jasmin"
+   }
+  ],
+  "steps": [
+   "Cuire le riz.",
+   "Dorer le poulet en dés avec le curry, ajouter carottes en rondelles et brocoli en fleurettes.",
+   "Verser lait de coco et soja, mijoter 8 minutes."
+  ],
+  "notes": "Brocoli et lait de coco chez Lidl, riz jasmin chez Aldi.",
+  "createdAt": "2026-12-03T09:00:00Z",
+  "week": "2026-S50",
+  "reheat": "2 min 30 à 800 W.",
+  "weekend": true
+ },
+ "c-crevettes-courgettes-tortiglioni": {
+  "title": "Tortiglioni aux crevettes, courgettes et citron",
+  "source": "claude",
+  "type": "midi",
+  "servings": 4,
+  "prep": 10,
+  "cuisson": 15,
+  "time": "25 min",
+  "tags": [
+   "italien",
+   "poisson"
+  ],
+  "ingredients": [
+   {
+    "q": "500 g",
+    "n": "tortiglioni"
+   },
+   {
+    "q": "400 g",
+    "n": "crevettes"
+   },
+   {
+    "q": "3",
+    "n": "courgettes"
+   },
+   {
+    "q": "2",
+    "n": "gousses d'ail"
+   },
+   {
+    "q": "1",
+    "n": "citron"
+   },
+   {
+    "q": "1 dl",
+    "n": "crème"
+   },
+   {
+    "q": "40 g",
+    "n": "parmesan"
+   }
+  ],
+  "steps": [
+   "Cuire les pâtes.",
+   "Poêler courgettes en dés et ail 5 minutes, ajouter les crevettes 3 minutes.",
+   "Ajouter crème, zeste et jus de citron, mélanger aux pâtes et au parmesan."
+  ],
+  "notes": "Crevettes chez Lidl jusqu'au samedi 05.12 : les acheter tôt ou les prendre surgelées.",
+  "createdAt": "2026-12-03T09:00:00Z",
+  "week": "2026-S50",
+  "reheat": "2 min à 600 W (crevettes : réchauffer doucement).",
+  "weekend": true
+ },
+ "c-couscous-poulet-legumes": {
+  "title": "Couscous au poulet, courgettes, poivrons et carottes",
+  "source": "claude",
+  "type": "midi",
+  "servings": 4,
+  "prep": 15,
+  "cuisson": 25,
+  "time": "40 min",
+  "tags": [
+   "méditerranéen",
+   "oriental"
+  ],
+  "ingredients": [
+   {
+    "q": "600 g",
+    "n": "filet de poulet"
+   },
+   {
+    "q": "2",
+    "n": "courgettes"
+   },
+   {
+    "q": "2",
+    "n": "poivrons"
+   },
+   {
+    "q": "3",
+    "n": "carottes"
+   },
+   {
+    "q": "400 g",
+    "n": "tomates concassées"
+   },
+   {
+    "q": "1 boîte",
+    "n": "pois chiches"
+   },
+   {
+    "q": "1 cs",
+    "n": "ras el hanout"
+   },
+   {
+    "q": "300 g",
+    "n": "couscous"
+   }
+  ],
+  "steps": [
+   "Dorer le poulet en morceaux avec les épices.",
+   "Ajouter légumes en gros dés, tomates et pois chiches, mijoter 20 minutes.",
+   "Préparer le couscous à l'eau bouillante, servir à côté."
+  ],
+  "notes": "Couscous et courgettes chez Lidl, poivrons Kapija chez Denner.",
+  "createdAt": "2026-12-03T09:00:00Z",
+  "week": "2026-S50",
+  "reheat": "Couscous et sauce dans la même boîte, 2 min 30 à 800 W.",
+  "weekend": true
+ },
+ "c-tortelloni-gratines-tomate": {
+  "title": "Tortelloni gratinés à la tomate et épinards",
   "source": "claude",
   "type": "midi",
   "servings": 4,
@@ -2404,56 +2567,56 @@
   "time": "30 min",
   "tags": [
    "italien",
-   "familial"
+   "four"
   ],
   "ingredients": [
    {
-    "q": "500 g",
-    "n": "tortiglioni"
+    "q": "800 g",
+    "n": "tortelloni"
    },
    {
-    "q": "500 g",
-    "n": "filet de poulet"
+    "q": "7 dl",
+    "n": "passata"
    },
    {
-    "q": "2 pots",
-    "n": "sauce aux tomates cerises"
-   },
-   {
-    "q": "2",
-    "n": "courgettes"
+    "q": "200 g",
+    "n": "épinards"
    },
    {
     "q": "1",
-    "n": "gousse d'ail"
+    "n": "courgette"
    },
    {
-    "q": "40 g",
+    "q": "125 g",
+    "n": "mozzarella"
+   },
+   {
+    "q": "30 g",
     "n": "parmesan"
    }
   ],
   "steps": [
-   "Cuire les tortiglioni.",
-   "Dorer le poulet en dés avec l'ail et les courgettes.",
-   "Ajouter la sauce, mijoter 8 minutes, mélanger aux pâtes et au parmesan."
+   "Cuire les tortelloni 2 minutes de moins qu'indiqué.",
+   "Mélanger avec la passata, les épinards et la courgette en dés dans un plat.",
+   "Couvrir de mozzarella et parmesan, gratiner 15 minutes à 220 °C."
   ],
-  "notes": "Sauce Italiamo chez Lidl, tortiglioni chez Aldi.",
-  "createdAt": "2026-11-26T09:40:00Z",
-  "week": "2026-S49",
+  "notes": "Tortelloni Rana et passata Cirio chez Denner.",
+  "createdAt": "2026-12-03T09:00:00Z",
+  "week": "2026-S50",
   "reheat": "2 min 30 à 800 W.",
   "weekend": true
  },
- "c-hache-chou-riz-coreen": {
-  "title": "Bœuf haché à la coréenne, carottes et riz jasmin",
+ "c-hache-poivrons-boulgour": {
+  "title": "Haché aux poivrons, boulgour à la tomate",
   "source": "claude",
   "type": "midi",
   "servings": 4,
-  "prep": 15,
-  "cuisson": 15,
+  "prep": 10,
+  "cuisson": 20,
   "time": "30 min",
   "tags": [
-   "coréen",
-   "asiatique"
+   "méditerranéen",
+   "turc"
   ],
   "ingredients": [
    {
@@ -2462,11 +2625,60 @@
    },
    {
     "q": "3",
-    "n": "carottes"
+    "n": "poivrons"
    },
    {
-    "q": "300 g",
-    "n": "haricots verts"
+    "q": "1",
+    "n": "oignon"
+   },
+   {
+    "q": "400 g",
+    "n": "tomates concassées"
+   },
+   {
+    "q": "1 cc",
+    "n": "paprika"
+   },
+   {
+    "q": "250 g",
+    "n": "boulgour"
+   },
+   {
+    "q": "1",
+    "n": "courgette"
+   }
+  ],
+  "steps": [
+   "Dorer la viande avec l'oignon et le paprika.",
+   "Ajouter poivrons et courgette en dés, puis tomates.",
+   "Ajouter le boulgour et 5 dl d'eau, cuire 15 minutes à couvert."
+  ],
+  "notes": "Boulgour chez Lidl, poivrons chez Denner.",
+  "createdAt": "2026-12-03T09:00:00Z",
+  "week": "2026-S50",
+  "reheat": "2 min 30 à 800 W avec un filet d'eau.",
+  "weekend": true
+ },
+ "c-poulet-orange-haricots": {
+  "title": "Poulet à l'orange, haricots verts et riz",
+  "source": "claude",
+  "type": "midi",
+  "servings": 4,
+  "prep": 10,
+  "cuisson": 20,
+  "time": "30 min",
+  "tags": [
+   "asiatique",
+   "sucré-salé"
+  ],
+  "ingredients": [
+   {
+    "q": "600 g",
+    "n": "filet de poulet"
+   },
+   {
+    "q": "2",
+    "n": "oranges"
    },
    {
     "q": "3 cs",
@@ -2477,31 +2689,31 @@
     "n": "miel"
    },
    {
-    "q": "1 cc",
-    "n": "huile de sésame"
+    "q": "1 cs",
+    "n": "maïzena"
    },
    {
-    "q": "2",
-    "n": "gousses d'ail"
+    "q": "400 g",
+    "n": "haricots verts"
    },
    {
     "q": "250 g",
-    "n": "riz jasmin"
+    "n": "riz"
    }
   ],
   "steps": [
-   "Cuire le riz et les haricots.",
-   "Dorer la viande avec l'ail, ajouter carottes râpées.",
-   "Ajouter soja, miel et sésame, laisser caraméliser 2 minutes."
+   "Cuire riz et haricots.",
+   "Dorer le poulet en dés.",
+   "Ajouter jus et zeste d'orange, soja, miel et maïzena délayée, laisser napper 3 minutes."
   ],
-  "notes": "Riz jasmin chez Aldi.",
-  "createdAt": "2026-11-26T09:40:00Z",
-  "week": "2026-S49",
+  "notes": "Oranges à 0.89 le kilo chez Lidl, haricots chez Denner.",
+  "createdAt": "2026-12-03T09:00:00Z",
+  "week": "2026-S50",
   "reheat": "2 min 30 à 800 W.",
   "weekend": true
  },
- "c-penne-lard-petits-pois": {
-  "title": "Tortiglioni au lard, petits pois et crème",
+ "c-pates-saumon-brocoli": {
+  "title": "Pâtes au saumon et brocoli, sauce citron",
   "source": "claude",
   "type": "midi",
   "servings": 4,
@@ -2509,7 +2721,7 @@
   "cuisson": 15,
   "time": "25 min",
   "tags": [
-   "italien",
+   "poisson",
    "crémeux"
   ],
   "ingredients": [
@@ -2518,12 +2730,12 @@
     "n": "tortiglioni"
    },
    {
-    "q": "150 g",
-    "n": "lard"
+    "q": "300 g",
+    "n": "saumon"
    },
    {
-    "q": "300 g",
-    "n": "petits pois"
+    "q": "500 g",
+    "n": "brocoli"
    },
    {
     "q": "2 dl",
@@ -2531,291 +2743,56 @@
    },
    {
     "q": "1",
-    "n": "oignon"
-   },
-   {
-    "q": "40 g",
-    "n": "parmesan"
-   }
-  ],
-  "steps": [
-   "Cuire les pâtes avec les petits pois les 4 dernières minutes.",
-   "Dorer le lard et l'oignon, ajouter la crème.",
-   "Mélanger avec les pâtes et le parmesan."
-  ],
-  "notes": "Lard Swiss Bacon chez Aldi.",
-  "createdAt": "2026-11-26T09:40:00Z",
-  "week": "2026-S49",
-  "reheat": "2 min à 800 W avec un peu de lait.",
-  "weekend": true
- },
- "c-poulet-paprika-patates-douces": {
-  "title": "Poulet au paprika, patates douces et brocoli au four",
-  "source": "claude",
-  "type": "midi",
-  "servings": 4,
-  "prep": 15,
-  "cuisson": 30,
-  "time": "45 min",
-  "tags": [
-   "four",
-   "familial"
-  ],
-  "ingredients": [
-   {
-    "q": "600 g",
-    "n": "filet de poulet"
-   },
-   {
-    "q": "600 g",
-    "n": "patates douces"
-   },
-   {
-    "q": "1",
-    "n": "brocoli"
-   },
-   {
-    "q": "2 cs",
-    "n": "huile"
-   },
-   {
-    "q": "2 cc",
-    "n": "paprika fumé"
-   },
-   {
-    "q": "1",
     "n": "citron"
-   }
-  ],
-  "steps": [
-   "Couper patates douces et poulet en morceaux, mélanger avec huile et paprika.",
-   "Rôtir 20 minutes à 200 °C, ajouter le brocoli 10 minutes.",
-   "Arroser de citron."
-  ],
-  "notes": "Tout cuit sur une plaque.",
-  "createdAt": "2026-11-26T09:40:00Z",
-  "week": "2026-S49",
-  "reheat": "2 min 30 à 800 W.",
-  "weekend": true
- },
- "c-curry-lentilles-epinards": {
-  "title": "Curry de lentilles corail, épinards et riz",
-  "source": "claude",
-  "type": "midi",
-  "servings": 4,
-  "prep": 10,
-  "cuisson": 25,
-  "time": "35 min",
-  "tags": [
-   "indien",
-   "végétarien"
-  ],
-  "ingredients": [
-   {
-    "q": "250 g",
-    "n": "lentilles rouges"
-   },
-   {
-    "q": "4 dl",
-    "n": "lait de coco"
-   },
-   {
-    "q": "400 g",
-    "n": "tomates concassées"
-   },
-   {
-    "q": "200 g",
-    "n": "épinards"
-   },
-   {
-    "q": "2",
-    "n": "carottes"
    },
    {
     "q": "1 cs",
-    "n": "curry doux"
-   },
-   {
-    "q": "250 g",
-    "n": "riz"
+    "n": "aneth"
    }
   ],
   "steps": [
-   "Cuire le riz.",
-   "Mijoter lentilles, carottes en dés, tomates, lait de coco et curry 20 minutes.",
-   "Ajouter les épinards 2 minutes."
+   "Cuire les pâtes avec le brocoli les 4 dernières minutes.",
+   "Poêler le saumon en dés 3 minutes, ajouter crème, citron et aneth.",
+   "Mélanger le tout."
   ],
-  "notes": "Tomates concassées à 0.49 chez Lidl.",
-  "createdAt": "2026-11-26T09:40:00Z",
-  "week": "2026-S49",
-  "reheat": "2 min 30 à 800 W.",
-  "weekend": true
- },
- "c-thon-riz-tomate": {
-  "title": "Riz à la tomate, thon et haricots verts",
-  "source": "claude",
-  "type": "midi",
-  "servings": 4,
-  "prep": 10,
-  "cuisson": 20,
-  "time": "30 min",
-  "tags": [
-   "méditerranéen",
-   "économique"
-  ],
-  "ingredients": [
-   {
-    "q": "250 g",
-    "n": "riz"
-   },
-   {
-    "q": "2 boîtes",
-    "n": "thon"
-   },
-   {
-    "q": "400 g",
-    "n": "tomates concassées"
-   },
-   {
-    "q": "300 g",
-    "n": "haricots verts"
-   },
-   {
-    "q": "1",
-    "n": "oignon"
-   },
-   {
-    "q": "1 cc",
-    "n": "origan"
-   }
-  ],
-  "steps": [
-   "Faire revenir l'oignon, ajouter riz, tomates, 5 dl d'eau et origan, cuire 18 minutes.",
-   "Cuire les haricots à part.",
-   "Mélanger avec le thon émietté."
-  ],
-  "notes": "Thon chez Lidl et Aldi.",
-  "createdAt": "2026-11-26T09:40:00Z",
-  "week": "2026-S49",
-  "reheat": "2 min à 800 W.",
+  "notes": "Saumon chez Migros ou Denner.",
+  "createdAt": "2026-12-03T09:00:00Z",
+  "week": "2026-S50",
+  "reheat": "2 min à 600 W.",
   "weekend": false
  },
- "c-gratin-chou-fleur-jambon": {
-  "title": "Gratin de chou-fleur, jambon et pommes de terre",
+ "c-quesadillas-jambon-poivrons": {
+  "title": "Quesadillas jambon, poivrons et fromage",
   "source": "claude",
-  "type": "midi",
-  "servings": 4,
-  "prep": 15,
-  "cuisson": 30,
-  "time": "45 min",
+  "type": "soir",
+  "servings": 2,
+  "prep": 10,
+  "cuisson": 8,
+  "time": "18 min",
   "tags": [
-   "suisse",
-   "gratin"
+   "tex-mex",
+   "express"
   ],
   "ingredients": [
    {
-    "q": "1",
-    "n": "chou-fleur"
+    "q": "4",
+    "n": "tortillas de blé"
    },
    {
-    "q": "600 g",
-    "n": "pommes de terre"
-   },
-   {
-    "q": "150 g",
+    "q": "100 g",
     "n": "jambon"
    },
    {
-    "q": "2.5 dl",
-    "n": "crème"
+    "q": "1",
+    "n": "poivron"
    },
    {
     "q": "100 g",
-    "n": "tomme ou raclette"
-   }
-  ],
-  "steps": [
-   "Cuire chou-fleur et pommes de terre 10 minutes.",
-   "Mettre dans un plat avec le jambon en dés et la crème.",
-   "Couvrir de fromage, gratiner 20 minutes à 200 °C."
-  ],
-  "notes": "Tomme vaudoise chez Aldi.",
-  "createdAt": "2026-11-26T09:40:00Z",
-  "week": "2026-S49",
-  "reheat": "3 min à 600 W.",
-  "weekend": true
- },
- "c-flammekueche-lardons-pommes": {
-  "title": "Tarte flambée au lard et pommes",
-  "source": "claude",
-  "type": "soir",
-  "servings": 2,
-  "prep": 10,
-  "cuisson": 12,
-  "time": "22 min",
-  "tags": [
-   "alsacien",
-   "four"
-  ],
-  "ingredients": [
-   {
-    "q": "1",
-    "n": "pâte à tarte flambée"
-   },
-   {
-    "q": "150 g",
-    "n": "crème fraîche"
-   },
-   {
-    "q": "100 g",
-    "n": "lard"
+    "n": "fromage râpé"
    },
    {
     "q": "1",
-    "n": "pomme"
-   },
-   {
-    "q": "40 g",
-    "n": "gruyère râpé"
-   }
-  ],
-  "steps": [
-   "Étaler la crème sur la pâte.",
-   "Ajouter lard et pomme en fines lamelles, parsemer de fromage.",
-   "Cuire 12 minutes à 230 °C."
-  ],
-  "notes": "Pâte fraîche chez Lidl, lard chez Aldi.",
-  "createdAt": "2026-11-26T09:40:00Z",
-  "week": "2026-S49"
- },
- "c-croute-vacherin": {
-  "title": "Croûte au vacherin et salade de clémentines",
-  "source": "claude",
-  "type": "soir",
-  "servings": 2,
-  "prep": 10,
-  "cuisson": 10,
-  "time": "20 min",
-  "tags": [
-   "suisse",
-   "fribourgeois"
-  ],
-  "ingredients": [
-   {
-    "q": "4 tranches",
-    "n": "pain"
-   },
-   {
-    "q": "150 g",
-    "n": "vacherin fribourgeois"
-   },
-   {
-    "q": "1 dl",
-    "n": "vin blanc ou lait"
-   },
-   {
-    "q": "2",
-    "n": "clémentines"
+    "n": "tomate"
    },
    {
     "q": "1 poignée",
@@ -2823,16 +2800,16 @@
    }
   ],
   "steps": [
-   "Imbiber légèrement le pain, couvrir de vacherin.",
-   "Gratiner 10 minutes à 220 °C.",
-   "Servir avec la salade et les clémentines en quartiers."
+   "Garnir deux tortillas de jambon, poivron en lamelles et fromage, refermer.",
+   "Dorer 3–4 minutes de chaque côté à la poêle.",
+   "Couper en parts, servir avec tomate et salade."
   ],
-  "notes": "Vacherin et clémentines chez Lidl.",
-  "createdAt": "2026-11-26T09:40:00Z",
-  "week": "2026-S49"
+  "notes": "Tortillas chez Migros, poivrons chez Denner.",
+  "createdAt": "2026-12-03T09:00:00Z",
+  "week": "2026-S50"
  },
- "c-rosti-viande-sechee": {
-  "title": "Rösti, œuf au plat et viande séchée",
+ "c-saumon-haricots-riz": {
+  "title": "Saumon poêlé, haricots verts et riz",
   "source": "claude",
   "type": "soir",
   "servings": 2,
@@ -2840,59 +2817,21 @@
   "cuisson": 15,
   "time": "20 min",
   "tags": [
-   "suisse",
+   "poisson",
    "express"
   ],
   "ingredients": [
    {
-    "q": "500 g",
-    "n": "rösti"
-   },
-   {
     "q": "2",
-    "n": "œufs"
+    "n": "pavés de saumon"
    },
    {
-    "q": "80 g",
-    "n": "viande séchée"
+    "q": "250 g",
+    "n": "haricots verts"
    },
    {
-    "q": "1",
-    "n": "tomate"
-   }
-  ],
-  "steps": [
-   "Dorer le rösti en galette.",
-   "Cuire les œufs au plat, servir avec la viande séchée et la tomate."
-  ],
-  "notes": "Rösti et viande des Grisons chez Aldi.",
-  "createdAt": "2026-11-26T09:40:00Z",
-  "week": "2026-S49"
- },
- "c-escalope-panee-salade": {
-  "title": "Escalope panée, quartiers de pommes de terre et brocoli",
-  "source": "claude",
-  "type": "soir",
-  "servings": 2,
-  "prep": 5,
-  "cuisson": 15,
-  "time": "20 min",
-  "tags": [
-   "express",
-   "four"
-  ],
-  "ingredients": [
-   {
-    "q": "2",
-    "n": "escalopes de poulet panées"
-   },
-   {
-    "q": "400 g",
-    "n": "quartiers de pommes de terre"
-   },
-   {
-    "q": "1/2",
-    "n": "brocoli"
+    "q": "120 g",
+    "n": "riz"
    },
    {
     "q": "1",
@@ -2900,176 +2839,281 @@
    }
   ],
   "steps": [
-   "Cuire escalopes et quartiers au four 15 minutes.",
-   "Cuire le brocoli à la vapeur.",
+   "Cuire riz et haricots.",
+   "Poêler le saumon 4 minutes côté peau, 2 minutes de l'autre.",
    "Servir avec du citron."
   ],
-  "notes": "Escalopes panées Chef Select chez Lidl.",
-  "createdAt": "2026-11-26T09:40:00Z",
-  "week": "2026-S49"
+  "notes": "Saumon Arctic Fish chez Denner.",
+  "createdAt": "2026-12-03T09:00:00Z",
+  "week": "2026-S50"
  },
- "c-veloute-patate-douce": {
-  "title": "Velouté de patate douce coco, tartines au séré",
+ "c-batonnets-amandine": {
+  "title": "Bâtonnets de poisson, pommes Amandine et salade",
   "source": "claude",
   "type": "soir",
   "servings": 2,
-  "prep": 10,
+  "prep": 5,
   "cuisson": 20,
-  "time": "30 min",
+  "time": "25 min",
   "tags": [
-   "soupe",
-   "douceur"
+   "express",
+   "four"
+  ],
+  "ingredients": [
+   {
+    "q": "10",
+    "n": "bâtonnets de poisson"
+   },
+   {
+    "q": "500 g",
+    "n": "pommes de terre Amandine"
+   },
+   {
+    "q": "1/2",
+    "n": "laitue iceberg"
+   },
+   {
+    "q": "2 cs",
+    "n": "sauce tartare ou séré aux herbes"
+   }
+  ],
+  "steps": [
+   "Couper les pommes de terre en deux, rôtir 20 minutes à 220 °C avec un peu d'huile.",
+   "Ajouter les bâtonnets les 12 dernières minutes.",
+   "Servir avec la salade et la sauce."
+  ],
+  "notes": "Bâtonnets Findus chez Lidl, Amandine chez Migros, iceberg à 0.89 chez Denner.",
+  "createdAt": "2026-12-03T09:00:00Z",
+  "week": "2026-S50"
+ },
+ "c-raclette-poele-amandine": {
+  "title": "Raclette à la poêle sur pommes de terre",
+  "source": "claude",
+  "type": "soir",
+  "servings": 2,
+  "prep": 5,
+  "cuisson": 20,
+  "time": "25 min",
+  "tags": [
+   "suisse",
+   "express"
   ],
   "ingredients": [
    {
     "q": "500 g",
-    "n": "patates douces"
+    "n": "pommes de terre Amandine"
+   },
+   {
+    "q": "200 g",
+    "n": "raclette en tranches"
+   },
+   {
+    "q": "1 bocal",
+    "n": "cornichons"
    },
    {
     "q": "1",
-    "n": "oignon"
-   },
-   {
-    "q": "2 dl",
-    "n": "lait de coco"
-   },
-   {
-    "q": "4 dl",
-    "n": "bouillon"
-   },
-   {
-    "q": "4 tranches",
-    "n": "pain"
-   },
-   {
-    "q": "100 g",
-    "n": "séré aux herbes"
+    "n": "tomate"
    }
   ],
   "steps": [
-   "Cuire patates douces et oignon dans le bouillon 20 minutes.",
-   "Mixer avec le lait de coco.",
-   "Servir avec les tartines au séré."
+   "Cuire les pommes de terre à l'eau.",
+   "Les couper en deux dans une poêle, couvrir de raclette, couvercle 3 minutes.",
+   "Servir avec cornichons et tomate."
   ],
-  "notes": "Se double pour le lendemain.",
-  "createdAt": "2026-11-26T09:40:00Z",
-  "week": "2026-S49"
+  "notes": "Raclette en tranches chez Lidl.",
+  "createdAt": "2026-12-03T09:00:00Z",
+  "week": "2026-S50"
  },
- "c-raclette-quart-meule": {
-  "title": "Raclette maison au four",
+ "c-ramen-legumes-oeuf": {
+  "title": "Bol de nouilles ramen, légumes et œuf",
+  "source": "claude",
+  "type": "soir",
+  "servings": 2,
+  "prep": 10,
+  "cuisson": 8,
+  "time": "18 min",
+  "tags": [
+   "japonais",
+   "soupe"
+  ],
+  "ingredients": [
+   {
+    "q": "2 paquets",
+    "n": "nouilles ramen"
+   },
+   {
+    "q": "2",
+    "n": "œufs"
+   },
+   {
+    "q": "1",
+    "n": "carotte"
+   },
+   {
+    "q": "100 g",
+    "n": "brocoli"
+   },
+   {
+    "q": "1",
+    "n": "oignon nouveau"
+   },
+   {
+    "q": "1 cs",
+    "n": "sauce soja"
+   }
+  ],
+  "steps": [
+   "Cuire les œufs 6 minutes 30, les écaler.",
+   "Cuire les nouilles avec carotte en julienne et brocoli dans le bouillon.",
+   "Servir avec l'œuf coupé, l'oignon et un trait de soja."
+  ],
+  "notes": "Nouilles Demae Ramen chez Denner.",
+  "createdAt": "2026-12-03T09:00:00Z",
+  "week": "2026-S50"
+ },
+ "c-cuisses-poulet-clementines": {
+  "title": "Cuisses de poulet rôties aux clémentines",
   "source": "claude",
   "type": "weekend",
   "servings": 2,
   "prep": 10,
+  "cuisson": 45,
+  "time": "55 min",
+  "tags": [
+   "four",
+   "hiver"
+  ],
+  "ingredients": [
+   {
+    "q": "4",
+    "n": "cuisses de poulet"
+   },
+   {
+    "q": "3",
+    "n": "clémentines"
+   },
+   {
+    "q": "500 g",
+    "n": "pommes de terre Amandine"
+   },
+   {
+    "q": "2",
+    "n": "carottes"
+   },
+   {
+    "q": "1 cs",
+    "n": "miel"
+   },
+   {
+    "q": "1 cc",
+    "n": "thym"
+   }
+  ],
+  "steps": [
+   "Disposer poulet, pommes de terre et carottes dans un plat.",
+   "Ajouter clémentines en quartiers, miel, thym et huile.",
+   "Rôtir 45 minutes à 200 °C."
+  ],
+  "notes": "Cuisses Optigal (suisses) chez Migros.",
+  "createdAt": "2026-12-03T09:00:00Z",
+  "week": "2026-S50",
+  "weekend": true
+ },
+ "c-dorade-four-tomates": {
+  "title": "Dorade au four, tomates et citron",
+  "source": "claude",
+  "type": "weekend",
+  "servings": 2,
+  "prep": 15,
   "cuisson": 25,
+  "time": "40 min",
+  "tags": [
+   "méditerranéen",
+   "poisson"
+  ],
+  "ingredients": [
+   {
+    "q": "2",
+    "n": "dorades vidées"
+   },
+   {
+    "q": "300 g",
+    "n": "tomates"
+   },
+   {
+    "q": "1",
+    "n": "citron"
+   },
+   {
+    "q": "2",
+    "n": "gousses d'ail"
+   },
+   {
+    "q": "400 g",
+    "n": "pommes de terre"
+   },
+   {
+    "q": "2 cs",
+    "n": "huile d'olive"
+   }
+  ],
+  "steps": [
+   "Pommes de terre en fines rondelles au fond du plat, 10 minutes à 200 °C.",
+   "Poser les dorades farcies de citron et ail, ajouter les tomates.",
+   "Cuire 20–25 minutes."
+  ],
+  "notes": "Dorades royales chez Denner.",
+  "createdAt": "2026-12-03T09:00:00Z",
+  "week": "2026-S50",
+  "weekend": true
+ },
+ "c-moules-frites-four": {
+  "title": "Moules marinières et frites au four",
+  "source": "claude",
+  "type": "weekend",
+  "servings": 2,
+  "prep": 15,
+  "cuisson": 20,
   "time": "35 min",
   "tags": [
-   "suisse",
+   "belge",
    "convivial"
   ],
   "ingredients": [
    {
-    "q": "700 g",
-    "n": "pommes de terre"
-   },
-   {
-    "q": "350 g",
-    "n": "raclette"
-   },
-   {
-    "q": "100 g",
-    "n": "viande séchée"
-   },
-   {
-    "q": "1 bocal",
-    "n": "cornichons et oignons"
-   }
-  ],
-  "steps": [
-   "Cuire les pommes de terre.",
-   "Faire fondre la raclette en tranches au four 6 minutes, ou à l'appareil.",
-   "Servir avec charcuterie et condiments."
-  ],
-  "notes": "Raclette Qualité Suisse chez Lidl.",
-  "createdAt": "2026-11-26T09:40:00Z",
-  "week": "2026-S49"
- },
- "c-moitie-moitie-maison": {
-  "title": "Fondue au vacherin et pommes de terre",
-  "source": "claude",
-  "type": "weekend",
-  "servings": 2,
-  "prep": 10,
-  "cuisson": 15,
-  "time": "25 min",
-  "tags": [
-   "suisse",
-   "fribourgeois"
-  ],
-  "ingredients": [
-   {
-    "q": "300 g",
-    "n": "vacherin fribourgeois"
-   },
-   {
-    "q": "1 dl",
-    "n": "eau chaude"
-   },
-   {
-    "q": "600 g",
-    "n": "pommes de terre"
-   }
-  ],
-  "steps": [
-   "Cuire les pommes de terre.",
-   "Faire fondre doucement le vacherin en morceaux dans l'eau chaude (sans bouillir).",
-   "Tremper les pommes de terre."
-  ],
-  "notes": "La fondue fribourgeoise au vacherin pur.",
-  "createdAt": "2026-11-26T09:40:00Z",
-  "week": "2026-S49"
- },
- "c-poulet-roti-legumes-hiver": {
-  "title": "Émincé de poulet aux champignons et rösti",
-  "source": "claude",
-  "type": "weekend",
-  "servings": 2,
-  "prep": 10,
-  "cuisson": 20,
-  "time": "30 min",
-  "tags": [
-   "suisse",
-   "zurichois"
-  ],
-  "ingredients": [
-   {
-    "q": "300 g",
-    "n": "émincé de poulet"
-   },
-   {
-    "q": "200 g",
-    "n": "champignons"
+    "q": "1.5 kg",
+    "n": "moules"
    },
    {
     "q": "1",
     "n": "échalote"
    },
    {
-    "q": "2 dl",
+    "q": "1 dl",
+    "n": "vin blanc"
+   },
+   {
+    "q": "1 dl",
     "n": "crème"
    },
    {
-    "q": "500 g",
-    "n": "rösti"
+    "q": "1 bouquet",
+    "n": "persil"
+   },
+   {
+    "q": "600 g",
+    "n": "frites au four"
    }
   ],
   "steps": [
-   "Dorer le rösti.",
-   "Saisir l'émincé, ajouter échalote et champignons.",
-   "Ajouter la crème, réduire 3 minutes."
+   "Cuire les frites au four.",
+   "Faire suer l'échalote, ajouter vin et moules, couvrir 6 minutes en secouant.",
+   "Ajouter crème et persil."
   ],
-  "notes": "Façon émincé zurichois, en version poulet.",
-  "createdAt": "2026-11-26T09:40:00Z",
-  "week": "2026-S49"
+  "notes": "Moules à moitié prix chez Migros.",
+  "createdAt": "2026-12-03T09:00:00Z",
+  "week": "2026-S50",
+  "weekend": true
  }
 }

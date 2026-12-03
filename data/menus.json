@@ -1,46 +1,46 @@
 {
- "week": "2026-S49",
- "label": "Menus du lun. 30.11 au ven. 04.12",
- "intro": "Deux menus au choix pour deux personnes. Courses d'ici mercredi 02.12 pour profiter des actions (Denner et Migros seront ajoutés lundi).",
+ "week": "2026-S50",
+ "label": "Menus du lun. 07.12 au ven. 11.12",
+ "intro": "Deux menus au choix pour deux personnes. Courses d'ici mercredi 09.12 pour profiter des actions.",
  "options": [
   {
    "nom": "Menu 1",
-   "theme": "Italie et Asie",
+   "theme": "Asie et Italie",
    "midi": [
     {
      "days": "Lun – Mar",
      "when": "cuisiné dim. soir",
-     "recipeId": "moi-carbonara",
+     "recipeId": "c-poulet-coco-brocoli-riz",
      "portions": 4,
-     "tip": "Lard Swiss Bacon chez Aldi."
+     "tip": "Nouvelle idée. Brocoli et lait de coco chez Lidl."
     },
     {
      "days": "Mer – Jeu",
      "when": "cuisiné mar. soir",
-     "recipeId": "c-hache-chou-riz-coreen",
+     "recipeId": "moi-bolognese",
      "portions": 4,
-     "tip": "Nouvelle idée. Riz jasmin chez Aldi."
+     "tip": "Passata Cirio chez Denner."
     },
     {
      "days": "Ven",
      "when": "cuisiné jeu. soir",
-     "recipeId": "moi-poulet-sauce-tomate",
+     "recipeId": "c-tortelloni-gratines-tomate",
      "portions": 4,
-     "tip": "Tomates concassées à 0.49 chez Lidl."
+     "tip": "Nouvelle idée. Tortelloni Rana chez Denner."
     }
    ],
    "soir": [
     {
      "day": "Lun",
-     "recipeId": "c-rosti-viande-sechee"
+     "recipeId": "c-batonnets-amandine"
     },
     {
      "day": "Mar",
-     "recipeId": "c-croute-vacherin"
+     "recipeId": "c-quesadillas-jambon-poivrons"
     },
     {
      "day": "Mer",
-     "recipeId": "moi-croque"
+     "recipeId": "c-ramen-legumes-oeuf"
     },
     {
      "day": "Jeu",
@@ -49,62 +49,61 @@
     },
     {
      "day": "Ven",
-     "recipeId": "c-flammekueche-lardons-pommes"
+     "recipeId": "moi-crepes"
     }
    ],
-   "note": "Légumes : carottes, haricots, tomates."
+   "note": "Pas de butternut. Légumes : brocoli, carottes, épinards, poivrons."
   },
   {
    "nom": "Menu 2",
-   "theme": "Tex-mex et four",
+   "theme": "Méditerranée",
    "midi": [
     {
      "days": "Lun – Mar",
      "when": "cuisiné dim. soir",
-     "recipeId": "moi-tacquitos",
+     "recipeId": "moi-chili",
      "portions": 4,
-     "tip": "Poivrons et fromage frais pour la garniture."
+     "tip": "Poivrons Kapija chez Denner."
     },
     {
      "days": "Mer – Jeu",
      "when": "cuisiné mar. soir",
-     "recipeId": "c-poulet-tomates-cerises-tortiglioni",
+     "recipeId": "c-couscous-poulet-legumes",
      "portions": 4,
-     "tip": "Nouvelle idée. Sauce Italiamo chez Lidl."
+     "tip": "Nouvelle idée. Couscous et courgettes chez Lidl."
     },
     {
      "days": "Ven",
      "when": "cuisiné jeu. soir",
-     "recipeId": "moi-courgettes-farcies",
+     "recipeId": "c-poulet-orange-haricots",
      "portions": 4,
-     "tip": "Courgettes et riz."
+     "tip": "Nouvelle idée. Oranges à 0.89 chez Lidl."
     }
    ],
    "soir": [
     {
      "day": "Lun",
-     "recipeId": "c-escalope-panee-salade"
+     "recipeId": "c-saumon-haricots-riz"
     },
     {
      "day": "Mar",
-     "recipeId": "c-veloute-patate-douce",
-     "tip": "Faire double dose pour jeudi."
+     "recipeId": "c-raclette-poele-amandine"
     },
     {
      "day": "Mer",
-     "recipeId": "moi-pain-viande-froide"
+     "recipeId": "moi-sandwich"
     },
     {
      "day": "Jeu",
-     "recipeId": "c-veloute-patate-douce",
-     "leftover": true
+     "recipeId": "moi-pain-fromage-yaourt",
+     "tip": "Soir de fournée : rien à cuisiner."
     },
     {
      "day": "Ven",
-     "recipeId": "moi-gateau-courgette"
+     "recipeId": "moi-gateau-pommes"
     }
    ],
-   "note": "Pas de butternut. Légumes : courgettes, poivrons, patate douce."
+   "note": "Pas de butternut. Légumes : poivrons, courgettes, carottes, haricots."
   }
  ]
 }
