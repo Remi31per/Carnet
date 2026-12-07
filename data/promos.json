@@ -108,19 +108,6 @@
   "regular": 5.49,
   "pct": 28
  },
- "l-crevettes": {
-  "store": "lidl",
-  "name": "Crevettes ASC Ocean Sea",
-  "format": "450 g",
-  "price": 8.99,
-  "cat": "Poisson",
-  "keywords": [
-   "crevettes"
-  ],
-  "until": "jusqu'au sam. 05.12",
-  "regular": 11.99,
-  "pct": 25
- },
  "l-lait-coco": {
   "store": "lidl",
   "name": "Lait de coco Thai Kitchen",
@@ -585,5 +572,62 @@
    "séré"
   ],
   "until": "jusqu'à épuisement du stock"
+ },
+ "l-pak-choi": {
+  "store": "lidl",
+  "name": "Pak choï suisse",
+  "format": "pièce",
+  "price": 0.99,
+  "cat": "Fruits & légumes",
+  "keywords": [
+   "pak choï",
+   "chou chinois"
+  ],
+  "until": "jusqu'au mer. 09.12",
+  "regular": 1.49,
+  "pct": 34
+ },
+ "m-minestrone": {
+  "store": "migros",
+  "name": "Mélange de légumes minestrone",
+  "format": "paquet",
+  "price": 3.26,
+  "cat": "Fruits & légumes",
+  "keywords": [
+   "minestrone",
+   "légumes pour soupe",
+   "légumes"
+  ],
+  "until": "jusqu'au mer. 09.12",
+  "regular": 4.35,
+  "pct": 25,
+  "condition": "Migros Vaud"
+ },
+ "a-sugo": {
+  "store": "aldi",
+  "name": "Sugo de base (basilic, bolognaise ou arrabbiata)",
+  "format": "bocal",
+  "price": 0.99,
+  "cat": "Épicerie",
+  "keywords": [
+   "sauce tomate",
+   "sugo",
+   "passata"
+  ],
+  "until": "jusqu'à épuisement du stock"
+ },
+ "d-sainte-maure": {
+  "store": "denner",
+  "name": "Fromage de chèvre Sainte-Maure Soignon",
+  "format": "pièce",
+  "price": 3.95,
+  "cat": "Fromages",
+  "keywords": [
+   "chèvre",
+   "fromage de chèvre"
+  ],
+  "until": "jusqu'au mer. 09.12",
+  "regular": 5.65,
+  "pct": 30
  }
 }
