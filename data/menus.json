@@ -1,109 +1,109 @@
 {
- "week": "2026-S50",
- "label": "Menus du lun. 07.12 au ven. 11.12",
- "intro": "Deux menus au choix pour deux personnes. Courses d'ici mercredi 09.12 pour profiter des actions.",
+ "week": "2026-S51",
+ "label": "Menus du lun. 14.12 au ven. 18.12",
+ "intro": "Deux menus au choix pour deux personnes. Courses d'ici mercredi 16.12 pour profiter des actions.",
  "options": [
   {
    "nom": "Menu 1",
-   "theme": "Asie et Italie",
+   "theme": "Crème et Méditerranée",
    "midi": [
     {
      "days": "Lun – Mar",
      "when": "cuisiné dim. soir",
-     "recipeId": "c-poulet-coco-brocoli-riz",
+     "recipeId": "moi-poulet-moutarde",
      "portions": 4,
-     "tip": "Nouvelle idée. Brocoli et lait de coco chez Lidl."
+     "tip": "Médaillons de poulet suisses chez Lidl."
     },
     {
      "days": "Mer – Jeu",
      "when": "cuisiné mar. soir",
-     "recipeId": "moi-bolognese",
+     "recipeId": "c-poulet-fenouil-tagliatelles",
      "portions": 4,
-     "tip": "Passata Cirio chez Denner."
+     "tip": "Nouvelle idée. Fenouil et tagliatelles chez Lidl."
     },
     {
      "days": "Ven",
      "when": "cuisiné jeu. soir",
-     "recipeId": "c-tortelloni-gratines-tomate",
+     "recipeId": "c-elicoidali-thon-olives",
      "portions": 4,
-     "tip": "Nouvelle idée. Tortelloni Rana chez Denner."
+     "tip": "Nouvelle idée. Elicoidali chez Denner, thon chez Aldi."
     }
    ],
    "soir": [
     {
      "day": "Lun",
-     "recipeId": "c-batonnets-amandine"
+     "recipeId": "c-medaillons-poulet-fenouil"
     },
     {
      "day": "Mar",
-     "recipeId": "c-quesadillas-jambon-poivrons"
+     "recipeId": "c-raclette-wedges"
     },
     {
      "day": "Mer",
-     "recipeId": "c-ramen-legumes-oeuf"
+     "recipeId": "c-saumon-fume-tresse"
     },
     {
      "day": "Jeu",
-     "recipeId": "moi-pain-fromage-yaourt",
-     "tip": "Soir de fournée : rien à cuisiner."
+     "recipeId": "moi-omelette",
+     "tip": "Soir de fournée : vite fait."
     },
     {
      "day": "Ven",
-     "recipeId": "moi-crepes"
+     "recipeId": "moi-flammekueche"
     }
    ],
-   "note": "Pas de butternut. Légumes : brocoli, carottes, épinards, poivrons."
+   "note": "Pas de butternut. Légumes : fenouil, courgette, tomates."
   },
   {
    "nom": "Menu 2",
-   "theme": "Méditerranée",
+   "theme": "Courge et Asie",
    "midi": [
     {
      "days": "Lun – Mar",
      "when": "cuisiné dim. soir",
-     "recipeId": "moi-chili",
+     "recipeId": "moi-butternut-farcie",
      "portions": 4,
-     "tip": "Poivrons Kapija chez Denner."
+     "tip": "Butternut IP-Suisse à 1.95 chez Denner."
     },
     {
      "days": "Mer – Jeu",
      "when": "cuisiné mar. soir",
-     "recipeId": "c-couscous-poulet-legumes",
+     "recipeId": "c-poulet-teriyaki-nouilles",
      "portions": 4,
-     "tip": "Nouvelle idée. Couscous et courgettes chez Lidl."
+     "tip": "Nouvelle idée. Médaillons de poulet suisses chez Lidl."
     },
     {
      "days": "Ven",
      "when": "cuisiné jeu. soir",
-     "recipeId": "c-poulet-orange-haricots",
+     "recipeId": "c-hache-chou-fleur-curry",
      "portions": 4,
-     "tip": "Nouvelle idée. Oranges à 0.89 chez Lidl."
+     "tip": "Nouvelle idée. Chou-fleur chez Denner."
     }
    ],
    "soir": [
     {
      "day": "Lun",
-     "recipeId": "c-saumon-haricots-riz"
+     "recipeId": "c-beignets-pdt-salade"
     },
     {
      "day": "Mar",
-     "recipeId": "c-raclette-poele-amandine"
+     "recipeId": "c-tete-moine-planchette"
     },
     {
      "day": "Mer",
-     "recipeId": "moi-sandwich"
+     "recipeId": "moi-pain-perdu"
     },
     {
      "day": "Jeu",
-     "recipeId": "moi-pain-fromage-yaourt",
-     "tip": "Soir de fournée : rien à cuisiner."
+     "recipeId": "c-saumon-fume-tresse",
+     "tip": "Soir de fournée : rien à cuire."
     },
     {
      "day": "Ven",
-     "recipeId": "moi-gateau-pommes"
+     "recipeId": "moi-tarte-tomates-thon-kzxh"
     }
    ],
-   "note": "Pas de butternut. Légumes : poivrons, courgettes, carottes, haricots."
+   "note": "Une seule butternut. Légumes : butternut, poivrons, chou-fleur, carottes."
   }
  ]
 }
