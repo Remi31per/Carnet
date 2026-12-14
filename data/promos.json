@@ -514,5 +514,39 @@
    "tomme"
   ],
   "until": "jusqu'à épuisement du stock"
+ },
+ "a-rosti": {
+  "store": "aldi",
+  "name": "Rösti",
+  "format": "paquet",
+  "price": 2.19,
+  "cat": "Épicerie",
+  "keywords": [
+   "rösti"
+  ],
+  "until": "jusqu'à épuisement du stock"
+ },
+ "a-tarte-flambee": {
+  "store": "aldi",
+  "name": "Tarte flambée Picco Belli",
+  "format": "paquet",
+  "price": 3.15,
+  "cat": "Épicerie",
+  "keywords": [
+   "tarte flambée",
+   "flammekueche"
+  ],
+  "until": "jusqu'à épuisement du stock"
+ },
+ "d-cannelloni": {
+  "store": "denner",
+  "name": "Cannelloni Fiorentina Rapelli",
+  "format": "400 g",
+  "price": 5.95,
+  "cat": "Épicerie",
+  "keywords": [
+   "cannelloni"
+  ],
+  "until": "jusqu'au mer. 16.12"
  }
 }
