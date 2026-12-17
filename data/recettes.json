@@ -2394,41 +2394,41 @@
   "completedBy": "claude",
   "updatedAt": "2026-11-01T01:15:00Z"
  },
- "c-poulet-fenouil-tagliatelles": {
-  "title": "Poulet au fenouil et citron, tagliatelles",
+ "c-fusilli-poulet-bolets": {
+  "title": "Fusilli au poulet et bolets, crème et carottes",
   "source": "claude",
   "type": "midi",
   "servings": 4,
-  "prep": 10,
+  "prep": 15,
   "cuisson": 20,
-  "time": "30 min",
+  "time": "35 min",
   "tags": [
-   "italien",
-   "méditerranéen"
+   "suisse",
+   "hiver"
   ],
   "ingredients": [
    {
     "q": "500 g",
-    "n": "tagliatelles"
+    "n": "fusilli"
    },
    {
-    "q": "540 g",
+    "q": "500 g",
     "n": "filet de poulet"
    },
    {
-    "q": "2",
-    "n": "fenouils"
+    "q": "20 g",
+    "n": "bolets séchés"
+   },
+   {
+    "q": "3",
+    "n": "carottes"
    },
    {
     "q": "1",
-    "n": "citron"
+    "n": "échalote"
    },
    {
-    "q": "1",
-    "n": "gousse d'ail"
-   },
-   {
-    "q": "2 dl",
+    "q": "2.5 dl",
     "n": "crème"
    },
    {
@@ -2437,18 +2437,18 @@
    }
   ],
   "steps": [
-   "Cuire les tagliatelles.",
-   "Dorer le poulet en dés, ajouter le fenouil émincé et l'ail, cuire 8 minutes.",
-   "Ajouter crème, zeste et jus de citron, mélanger aux pâtes et au parmesan."
+   "Tremper les bolets 15 minutes dans 1 dl d'eau chaude.",
+   "Cuire les fusilli. Dorer le poulet en dés avec l'échalote et les carottes en rondelles.",
+   "Ajouter bolets, leur eau filtrée et la crème, réduire 5 minutes, mélanger aux pâtes et au parmesan."
   ],
-  "notes": "Médaillons de poulet suisses, fenouil et tagliatelles chez Lidl.",
-  "createdAt": "2026-12-10T09:00:00Z",
-  "week": "2026-S51",
-  "reheat": "2 min 30 à 800 W avec un peu d'eau.",
+  "notes": "Bolets séchés et fusilli chez Migros.",
+  "createdAt": "2026-12-17T09:00:00Z",
+  "week": "2026-S52",
+  "reheat": "2 min 30 à 800 W avec un peu de lait.",
   "weekend": true
  },
- "c-elicoidali-thon-olives": {
-  "title": "Elicoidali au thon, tomates et olives",
+ "c-penne-arrabbiata-poulet": {
+  "title": "Penne arrabbiata douce au poulet et courgettes",
   "source": "claude",
   "type": "midi",
   "servings": 4,
@@ -2457,51 +2457,43 @@
   "time": "25 min",
   "tags": [
    "italien",
-   "méditerranéen"
+   "familial"
   ],
   "ingredients": [
    {
     "q": "500 g",
-    "n": "elicoidali"
-   },
-   {
-    "q": "2 boîtes",
-    "n": "thon"
-   },
-   {
-    "q": "1 bocal",
-    "n": "sugo basilic"
+    "n": "penne"
    },
    {
     "q": "500 g",
-    "n": "tomates"
+    "n": "filet de poulet"
    },
    {
-    "q": "1",
-    "n": "courgette"
+    "q": "2 bocaux",
+    "n": "sauce arrabbiata"
    },
    {
-    "q": "50 g",
-    "n": "olives"
+    "q": "2",
+    "n": "courgettes"
    },
    {
-    "q": "1 cc",
-    "n": "origan"
+    "q": "1 boule",
+    "n": "mozzarella"
    }
   ],
   "steps": [
-   "Cuire les pâtes.",
-   "Faire revenir courgette et tomates en dés 5 minutes, ajouter le sugo et l'origan.",
-   "Ajouter thon émietté et olives, mélanger aux pâtes."
+   "Cuire les penne.",
+   "Dorer le poulet en dés et les courgettes en demi-rondelles.",
+   "Ajouter la sauce, mijoter 5 minutes, mélanger aux pâtes et à la mozzarella en dés."
   ],
-  "notes": "Elicoidali Divella chez Denner, sugo et thon chez Aldi.",
-  "createdAt": "2026-12-10T09:00:00Z",
-  "week": "2026-S51",
-  "reheat": "2 min à 800 W.",
-  "weekend": false
+  "notes": "Pâtes et sauce à moitié prix chez Migros, courgettes chez Lidl. Moins piquant : moitié sauce basilic.",
+  "createdAt": "2026-12-17T09:00:00Z",
+  "week": "2026-S52",
+  "reheat": "2 min 30 à 800 W.",
+  "weekend": true
  },
- "c-poulet-teriyaki-nouilles": {
-  "title": "Poulet teriyaki, poivrons et nouilles sautées",
+ "c-riz-cantonais-poulet": {
+  "title": "Riz cantonais au poulet, épis de maïs et brocoli",
   "source": "claude",
   "type": "midi",
   "servings": 4,
@@ -2509,68 +2501,60 @@
   "cuisson": 15,
   "time": "30 min",
   "tags": [
-   "japonais",
+   "chinois",
    "asiatique"
   ],
   "ingredients": [
    {
-    "q": "600 g",
+    "q": "250 g",
+    "n": "riz jasmin"
+   },
+   {
+    "q": "500 g",
     "n": "filet de poulet"
    },
    {
-    "q": "2",
-    "n": "poivrons"
+    "q": "1 bocal",
+    "n": "petits épis de maïs"
+   },
+   {
+    "q": "500 g",
+    "n": "brocoli"
    },
    {
     "q": "2",
     "n": "carottes"
    },
    {
-    "q": "200 g",
-    "n": "pak choï ou brocoli"
+    "q": "3",
+    "n": "œufs"
    },
    {
     "q": "4 cs",
     "n": "sauce soja"
-   },
-   {
-    "q": "2 cs",
-    "n": "miel"
-   },
-   {
-    "q": "1 cs",
-    "n": "maïzena"
-   },
-   {
-    "q": "1 cc",
-    "n": "gingembre"
-   },
-   {
-    "q": "300 g",
-    "n": "nouilles aux œufs"
    }
   ],
   "steps": [
-   "Cuire les nouilles, égoutter.",
-   "Saisir le poulet en lamelles, ajouter les légumes émincés 5 minutes.",
-   "Ajouter soja, miel, gingembre et maïzena délayée, puis les nouilles, mélanger 2 minutes."
+   "Cuire le riz (idéalement la veille).",
+   "Brouiller les œufs, réserver. Saisir le poulet en dés, puis carottes, brocoli et épis de maïs.",
+   "Ajouter riz, œufs et soja, sauter 3 minutes."
   ],
-  "notes": "Médaillons de poulet suisses chez Lidl.",
-  "createdAt": "2026-12-10T09:00:00Z",
-  "week": "2026-S51",
+  "notes": "Épis de maïs et brocoli chez Lidl, riz jasmin chez Aldi.",
+  "createdAt": "2026-12-17T09:00:00Z",
+  "week": "2026-S52",
   "reheat": "2 min 30 à 800 W.",
   "weekend": true
  },
- "c-hache-chou-fleur-curry": {
-  "title": "Haché et chou-fleur au curry doux, riz jasmin",
+ "c-hache-carottes-basmati": {
+  "title": "Haché à l'orientale, carottes au cumin et riz basmati",
   "source": "claude",
   "type": "midi",
   "servings": 4,
   "prep": 10,
-  "cuisson": 20,
-  "time": "30 min",
+  "cuisson": 25,
+  "time": "35 min",
   "tags": [
-   "indien",
+   "oriental",
    "familial"
   ],
   "ingredients": [
@@ -2579,11 +2563,7 @@
     "n": "viande hachée de bœuf"
    },
    {
-    "q": "1",
-    "n": "chou-fleur"
-   },
-   {
-    "q": "2",
+    "q": "600 g",
     "n": "carottes"
    },
    {
@@ -2591,35 +2571,137 @@
     "n": "oignon"
    },
    {
+    "q": "1 cc",
+    "n": "cumin"
+   },
+   {
+    "q": "1 cc",
+    "n": "cannelle"
+   },
+   {
     "q": "400 g",
     "n": "tomates concassées"
    },
    {
-    "q": "1 dl",
-    "n": "crème"
-   },
-   {
-    "q": "1 cs",
-    "n": "curry doux"
+    "q": "50 g",
+    "n": "raisins secs"
    },
    {
     "q": "250 g",
-    "n": "riz jasmin"
+    "n": "riz basmati"
    }
   ],
   "steps": [
    "Cuire le riz.",
-   "Dorer la viande avec l'oignon et le curry.",
-   "Ajouter chou-fleur en petites fleurettes, carottes et tomates, mijoter 15 minutes, finir avec la crème."
+   "Dorer la viande avec l'oignon et les épices.",
+   "Ajouter carottes en rondelles, tomates et raisins, mijoter 20 minutes."
   ],
-  "notes": "Chou-fleur chez Denner, riz jasmin chez Aldi.",
-  "createdAt": "2026-12-10T09:00:00Z",
-  "week": "2026-S51",
+  "notes": "Carottes suisses chez Lidl, basmati chez Denner.",
+  "createdAt": "2026-12-17T09:00:00Z",
+  "week": "2026-S52",
   "reheat": "2 min 30 à 800 W.",
   "weekend": true
  },
- "c-farfalle-poulet-epinards": {
-  "title": "Farfalle au poulet, tomates cerises et épinards",
+ "c-poulet-orange-sanguine": {
+  "title": "Poulet à l'orange sanguine, carottes et boulgour",
+  "source": "claude",
+  "type": "midi",
+  "servings": 4,
+  "prep": 10,
+  "cuisson": 25,
+  "time": "35 min",
+  "tags": [
+   "méditerranéen",
+   "hiver"
+  ],
+  "ingredients": [
+   {
+    "q": "600 g",
+    "n": "filet de poulet"
+   },
+   {
+    "q": "3",
+    "n": "oranges sanguines"
+   },
+   {
+    "q": "600 g",
+    "n": "carottes"
+   },
+   {
+    "q": "1 cs",
+    "n": "miel"
+   },
+   {
+    "q": "1 cc",
+    "n": "thym"
+   },
+   {
+    "q": "250 g",
+    "n": "boulgour"
+   }
+  ],
+  "steps": [
+   "Cuire le boulgour.",
+   "Dorer le poulet en dés, ajouter carottes en bâtonnets, jus et zeste de 2 oranges, miel et thym, mijoter 15 minutes.",
+   "Ajouter la 3e orange en quartiers à la fin."
+  ],
+  "notes": "Oranges sanguines chez Denner, carottes suisses chez Lidl.",
+  "createdAt": "2026-12-17T09:00:00Z",
+  "week": "2026-S52",
+  "reheat": "2 min 30 à 800 W.",
+  "weekend": true
+ },
+ "c-gratin-fusilli-brocoli-raclette": {
+  "title": "Gratin de fusilli au brocoli, jambon et raclette",
+  "source": "claude",
+  "type": "midi",
+  "servings": 4,
+  "prep": 15,
+  "cuisson": 25,
+  "time": "40 min",
+  "tags": [
+   "suisse",
+   "gratin"
+  ],
+  "ingredients": [
+   {
+    "q": "500 g",
+    "n": "fusilli"
+   },
+   {
+    "q": "600 g",
+    "n": "brocoli"
+   },
+   {
+    "q": "150 g",
+    "n": "jambon"
+   },
+   {
+    "q": "2.5 dl",
+    "n": "crème"
+   },
+   {
+    "q": "2 dl",
+    "n": "lait"
+   },
+   {
+    "q": "200 g",
+    "n": "raclette"
+   }
+  ],
+  "steps": [
+   "Cuire les pâtes avec le brocoli les 4 dernières minutes.",
+   "Mélanger avec jambon, crème et lait dans un plat.",
+   "Couvrir de raclette, gratiner 20 minutes à 200 °C."
+  ],
+  "notes": "Raclette en bloc chez Lidl.",
+  "createdAt": "2026-12-17T09:00:00Z",
+  "week": "2026-S52",
+  "reheat": "3 min à 600 W.",
+  "weekend": true
+ },
+ "c-penne-alla-norma-poulet": {
+  "title": "Penne alla Norma au poulet et mozzarella",
   "source": "claude",
   "type": "midi",
   "servings": 4,
@@ -2628,265 +2710,69 @@
   "time": "25 min",
   "tags": [
    "italien",
-   "familial"
+   "sicilien"
   ],
   "ingredients": [
    {
     "q": "500 g",
-    "n": "farfalle"
-   },
-   {
-    "q": "500 g",
-    "n": "filet de poulet"
-   },
-   {
-    "q": "300 g",
-    "n": "tomates cerises"
-   },
-   {
-    "q": "200 g",
-    "n": "épinards"
-   },
-   {
-    "q": "1",
-    "n": "gousse d'ail"
-   },
-   {
-    "q": "150 g",
-    "n": "fromage frais"
-   },
-   {
-    "q": "40 g",
-    "n": "parmesan"
-   }
-  ],
-  "steps": [
-   "Cuire les farfalle.",
-   "Dorer le poulet en dés avec l'ail, ajouter les tomates coupées 4 minutes.",
-   "Ajouter épinards et fromage frais, mélanger aux pâtes et au parmesan."
-  ],
-  "notes": "Farfalle Garofalo à moitié prix chez Migros.",
-  "createdAt": "2026-12-10T09:00:00Z",
-  "week": "2026-S51",
-  "reheat": "2 min 30 à 800 W.",
-  "weekend": true
- },
- "c-spaetzli-poulet-poireaux": {
-  "title": "Spätzli poêlés au poulet, poireaux et crème",
-  "source": "claude",
-  "type": "midi",
-  "servings": 4,
-  "prep": 10,
-  "cuisson": 15,
-  "time": "25 min",
-  "tags": [
-   "suisse",
-   "crémeux"
-  ],
-  "ingredients": [
-   {
-    "q": "1 kg",
-    "n": "spätzli"
+    "n": "penne"
    },
    {
     "q": "500 g",
     "n": "filet de poulet"
    },
    {
-    "q": "2",
-    "n": "poireaux"
-   },
-   {
-    "q": "2",
-    "n": "carottes"
-   },
-   {
-    "q": "2 dl",
-    "n": "crème"
-   },
-   {
-    "q": "1 cc",
-    "n": "paprika"
-   }
-  ],
-  "steps": [
-   "Dorer les spätzli à la poêle, réserver.",
-   "Saisir le poulet en dés avec le paprika, ajouter poireaux et carottes émincés 6 minutes.",
-   "Ajouter la crème et les spätzli, mélanger."
-  ],
-  "notes": "Spätzli Anna's Best chez Migros.",
-  "createdAt": "2026-12-10T09:00:00Z",
-  "week": "2026-S51",
-  "reheat": "2 min 30 à 800 W avec un peu de lait.",
-  "weekend": true
- },
- "c-riz-paella-poulet": {
-  "title": "Riz façon paëlla au poulet, poivrons et petits pois",
-  "source": "claude",
-  "type": "midi",
-  "servings": 4,
-  "prep": 15,
-  "cuisson": 25,
-  "time": "40 min",
-  "tags": [
-   "espagnol",
-   "méditerranéen"
-  ],
-  "ingredients": [
-   {
-    "q": "500 g",
-    "n": "filet de poulet"
-   },
-   {
-    "q": "250 g",
-    "n": "riz"
-   },
-   {
-    "q": "2",
-    "n": "poivrons"
-   },
-   {
-    "q": "200 g",
-    "n": "petits pois"
-   },
-   {
-    "q": "400 g",
-    "n": "tomates concassées"
+    "q": "2 bocaux",
+    "n": "sauce alla Norma"
    },
    {
     "q": "1",
-    "n": "oignon"
-   },
-   {
-    "q": "1 cc",
-    "n": "paprika fumé"
-   },
-   {
-    "q": "1 sachet",
-    "n": "safran"
-   },
-   {
-    "q": "6 dl",
-    "n": "bouillon"
-   }
-  ],
-  "steps": [
-   "Dorer le poulet en dés avec oignon et paprika.",
-   "Ajouter riz, poivrons, tomates, safran et bouillon, cuire 18 minutes à couvert.",
-   "Ajouter les petits pois 5 minutes."
-  ],
-  "notes": "Un plat complet en une seule casserole.",
-  "createdAt": "2026-12-10T09:00:00Z",
-  "week": "2026-S51",
-  "reheat": "2 min 30 à 800 W avec un filet d'eau.",
-  "weekend": true
- },
- "c-medaillons-poulet-fenouil": {
-  "title": "Médaillons de poulet, fenouil poêlé et baguette",
-  "source": "claude",
-  "type": "soir",
-  "servings": 2,
-  "prep": 10,
-  "cuisson": 12,
-  "time": "22 min",
-  "tags": [
-   "méditerranéen",
-   "express"
-  ],
-  "ingredients": [
-   {
-    "q": "270 g",
-    "n": "médaillons de poulet"
+    "n": "courgette"
    },
    {
     "q": "1",
-    "n": "fenouil"
-   },
-   {
-    "q": "1",
-    "n": "citron"
-   },
-   {
-    "q": "1 cs",
-    "n": "huile d'olive"
-   },
-   {
-    "q": "1/2",
-    "n": "baguette"
-   }
-  ],
-  "steps": [
-   "Poêler le fenouil en tranches 8 minutes.",
-   "Saisir les médaillons 3 minutes par face.",
-   "Arroser de citron, servir avec la baguette."
-  ],
-  "notes": "Médaillons suisses et fenouil chez Lidl.",
-  "createdAt": "2026-12-10T09:00:00Z",
-  "week": "2026-S51"
- },
- "c-raclette-wedges": {
-  "title": "Wedges et raclette au four, cornichons",
-  "source": "claude",
-  "type": "soir",
-  "servings": 2,
-  "prep": 5,
-  "cuisson": 20,
-  "time": "25 min",
-  "tags": [
-   "suisse",
-   "express"
-  ],
-  "ingredients": [
-   {
-    "q": "500 g",
-    "n": "wedges"
-   },
-   {
-    "q": "200 g",
-    "n": "raclette en tranches"
-   },
-   {
-    "q": "1 bocal",
-    "n": "cornichons"
+    "n": "mozzarella"
    },
    {
     "q": "1 poignée",
-    "n": "salade"
+    "n": "basilic"
    }
   ],
   "steps": [
-   "Cuire les wedges au four 18 minutes.",
-   "Couvrir de raclette, remettre 3 minutes.",
-   "Servir avec cornichons et salade."
+   "Cuire les penne.",
+   "Dorer le poulet et la courgette en dés, ajouter la sauce, mijoter 5 minutes.",
+   "Mélanger aux pâtes, ajouter mozzarella et basilic."
   ],
-  "notes": "Raclette chez Lidl ou Migros, wedges chez Migros.",
-  "createdAt": "2026-12-10T09:00:00Z",
-  "week": "2026-S51"
+  "notes": "Sauce alla Norma (aubergines) à moitié prix chez Migros.",
+  "createdAt": "2026-12-17T09:00:00Z",
+  "week": "2026-S52",
+  "reheat": "2 min 30 à 800 W.",
+  "weekend": true
  },
- "c-saumon-fume-tresse": {
-  "title": "Tresse, saumon fumé et séré au citron",
+ "c-blinis-saumon-fume": {
+  "title": "Blinis au saumon fumé, crème citron et mâche",
   "source": "claude",
   "type": "soir",
   "servings": 2,
   "prep": 10,
-  "cuisson": 0,
-  "time": "10 min",
+  "cuisson": 3,
+  "time": "13 min",
   "tags": [
-   "express",
+   "fête",
    "froid"
   ],
   "ingredients": [
    {
-    "q": "1/2",
-    "n": "tresse"
+    "q": "12",
+    "n": "blinis"
    },
    {
     "q": "150 g",
     "n": "saumon fumé"
    },
    {
-    "q": "150 g",
-    "n": "séré"
+    "q": "100 g",
+    "n": "crème fraîche ou Philadelphia"
    },
    {
     "q": "1",
@@ -2898,221 +2784,171 @@
    },
    {
     "q": "1 sachet",
-    "n": "salade mêlée"
+    "n": "mâche"
    }
   ],
   "steps": [
-   "Mélanger séré, zeste de citron, aneth, sel et poivre.",
-   "Servir la tresse en tranches avec le saumon, le séré et la salade."
+   "Tiédir les blinis 3 minutes au grille-pain ou au four.",
+   "Mélanger crème, zeste de citron et aneth.",
+   "Garnir de crème et de saumon, servir avec la mâche."
   ],
-  "notes": "Saumon fumé à 5.90 et tresse chez Denner.",
-  "createdAt": "2026-12-10T09:00:00Z",
-  "week": "2026-S51"
+  "notes": "Un petit soir de fête sans cuisine. Saumon fumé chez Lidl (3.95) ou Denner.",
+  "createdAt": "2026-12-17T09:00:00Z",
+  "week": "2026-S52"
  },
- "c-tete-moine-planchette": {
-  "title": "Planchette Tête de Moine, pain croustillant et clémentines",
+ "c-tartines-chevre-miel": {
+  "title": "Tartines chèvre-miel au four, mâche et noix",
   "source": "claude",
   "type": "soir",
   "servings": 2,
   "prep": 10,
-  "cuisson": 0,
-  "time": "10 min",
+  "cuisson": 8,
+  "time": "18 min",
   "tags": [
-   "suisse",
-   "froid"
+   "français",
+   "express"
   ],
   "ingredients": [
    {
+    "q": "4 tranches",
+    "n": "pain"
+   },
+   {
     "q": "150 g",
-    "n": "Tête de Moine"
+    "n": "fromage de chèvre"
    },
    {
-    "q": "100 g",
-    "n": "jambon"
+    "q": "1 cs",
+    "n": "miel"
    },
    {
-    "q": "1",
-    "n": "pain croustillant"
+    "q": "30 g",
+    "n": "noix"
    },
    {
     "q": "1 sachet",
-    "n": "salade mêlée"
+    "n": "mâche"
    },
    {
-    "q": "4",
-    "n": "clémentines"
-   },
-   {
-    "q": "1 bocal",
-    "n": "cornichons"
+    "q": "1",
+    "n": "pomme"
    }
   ],
   "steps": [
-   "Faire des rosettes de Tête de Moine (ou de fines lamelles).",
-   "Disposer avec jambon, pain, salade et clémentines."
+   "Couvrir le pain de rondelles de chèvre, arroser de miel.",
+   "Gratiner 8 minutes à 220 °C.",
+   "Servir avec mâche, pomme en lamelles et noix."
   ],
-  "notes": "Tête de Moine et clémentines chez Denner.",
-  "createdAt": "2026-12-10T09:00:00Z",
-  "week": "2026-S51"
+  "notes": "Chèvre Pyramide et noix chez Lidl, mâche chez Denner.",
+  "createdAt": "2026-12-17T09:00:00Z",
+  "week": "2026-S52"
  },
- "c-beignets-pdt-salade": {
-  "title": "Beignets de pommes de terre farcis et salade mêlée",
+ "c-croquettes-rosti-oeuf": {
+  "title": "Croquettes de rösti, œuf au plat et salade",
   "source": "claude",
   "type": "soir",
   "servings": 2,
   "prep": 5,
-  "cuisson": 20,
-  "time": "25 min",
+  "cuisson": 15,
+  "time": "20 min",
   "tags": [
-   "express",
-   "four"
+   "suisse",
+   "express"
   ],
   "ingredients": [
    {
-    "q": "600 g",
-    "n": "beignets de pommes de terre farcis"
+    "q": "1 paquet",
+    "n": "croquettes de rösti"
+   },
+   {
+    "q": "2",
+    "n": "œufs"
+   },
+   {
+    "q": "100 g",
+    "n": "viande séchée ou Salsiz"
    },
    {
     "q": "1 sachet",
-    "n": "salade mêlée"
-   },
-   {
-    "q": "1",
-    "n": "tomate"
-   },
-   {
-    "q": "2 cs",
-    "n": "yogourt grec aux herbes"
+    "n": "mâche"
    }
   ],
   "steps": [
-   "Cuire les beignets au four selon le paquet.",
-   "Servir avec la salade, la tomate et le yogourt aux herbes."
+   "Cuire les croquettes au four selon le paquet.",
+   "Cuire les œufs au plat.",
+   "Servir avec la viande séchée et la salade."
   ],
-  "notes": "Beignets Harvest Basket chez Lidl.",
-  "createdAt": "2026-12-10T09:00:00Z",
-  "week": "2026-S51"
+  "notes": "Croquettes de rösti chez Denner, Salsiz chez Lidl.",
+  "createdAt": "2026-12-17T09:00:00Z",
+  "week": "2026-S52"
  },
- "c-fondue-chinoise-maison": {
-  "title": "Fondue chinoise et sauces",
+ "c-girasoli-beurre-parmesan": {
+  "title": "Girasoli au beurre et parmesan, tomates cerises",
   "source": "claude",
-  "type": "weekend",
+  "type": "soir",
   "servings": 2,
-  "prep": 15,
-  "cuisson": 15,
-  "time": "30 min",
+  "prep": 5,
+  "cuisson": 5,
+  "time": "10 min",
   "tags": [
-   "suisse",
-   "fête"
-  ],
-  "ingredients": [
-   {
-    "q": "400 g",
-    "n": "viande pour fondue chinoise (suisse)"
-   },
-   {
-    "q": "1 l",
-    "n": "bouillon"
-   },
-   {
-    "q": "300 g",
-    "n": "pommes de terre ou riz"
-   },
-   {
-    "q": "1 lot",
-    "n": "sauces pour fondue chinoise"
-   },
-   {
-    "q": "1 bocal",
-    "n": "cornichons"
-   },
-   {
-    "q": "1",
-    "n": "chou-fleur ou brocoli"
-   }
-  ],
-  "steps": [
-   "Chauffer le bouillon dans le caquelon.",
-   "Cuire les pommes de terre ou le riz.",
-   "Chacun cuit sa viande et ses légumes dans le bouillon, avec les sauces."
-  ],
-  "notes": "Sauces Thomy chez Denner. Prendre une viande d'origine suisse.",
-  "createdAt": "2026-12-10T09:00:00Z",
-  "week": "2026-S51",
-  "weekend": true
- },
- "c-tagliatelles-morilles": {
-  "title": "Tagliatelles aux morilles et à la crème",
-  "source": "claude",
-  "type": "weekend",
-  "servings": 2,
-  "prep": 10,
-  "cuisson": 15,
-  "time": "25 min",
-  "tags": [
-   "suisse",
-   "fête"
+   "italien",
+   "express"
   ],
   "ingredients": [
    {
     "q": "250 g",
-    "n": "tagliatelles"
+    "n": "girasoli"
    },
    {
-    "q": "20 g",
-    "n": "morilles séchées"
+    "q": "30 g",
+    "n": "beurre"
    },
    {
-    "q": "1",
-    "n": "échalote"
+    "q": "30 g",
+    "n": "parmesan"
    },
    {
-    "q": "2 dl",
-    "n": "crème"
+    "q": "250 g",
+    "n": "tomates cerises"
    },
    {
-    "q": "1 dl",
-    "n": "vin blanc"
-   },
-   {
-    "q": "1 bouquet",
-    "n": "ciboulette"
+    "q": "1 poignée",
+    "n": "roquette ou mâche"
    }
   ],
   "steps": [
-   "Réhydrater les morilles 30 minutes dans l'eau tiède.",
-   "Faire suer l'échalote, ajouter morilles, vin, puis crème, réduire 8 minutes.",
-   "Mélanger aux tagliatelles, parsemer de ciboulette."
+   "Cuire les girasoli selon le paquet.",
+   "Les mélanger au beurre fondu et au parmesan.",
+   "Servir avec tomates cerises et salade."
   ],
-  "notes": "Morilles séchées en action chez Migros.",
-  "createdAt": "2026-12-10T09:00:00Z",
-  "week": "2026-S51",
-  "weekend": true
+  "notes": "Girasoli Garofalo chez Migros.",
+  "createdAt": "2026-12-17T09:00:00Z",
+  "week": "2026-S52"
  },
- "c-saumon-four-fenouil": {
-  "title": "Pavés de saumon au four, fenouil et pommes de terre",
+ "c-cabillaud-linguine-citron": {
+  "title": "Cabillaud poêlé, linguine au citron et courgette",
   "source": "claude",
-  "type": "weekend",
+  "type": "soir",
   "servings": 2,
   "prep": 10,
-  "cuisson": 30,
-  "time": "40 min",
+  "cuisson": 12,
+  "time": "22 min",
   "tags": [
-   "four",
-   "poisson"
+   "poisson",
+   "méditerranéen"
   ],
   "ingredients": [
    {
     "q": "2",
-    "n": "pavés de saumon"
+    "n": "filets de cabillaud"
+   },
+   {
+    "q": "150 g",
+    "n": "linguine"
    },
    {
     "q": "1",
-    "n": "fenouil"
-   },
-   {
-    "q": "500 g",
-    "n": "pommes de terre"
+    "n": "courgette"
    },
    {
     "q": "1",
@@ -3123,17 +2959,169 @@
     "n": "huile d'olive"
    },
    {
-    "q": "1 cc",
-    "n": "thym"
+    "q": "1",
+    "n": "gousse d'ail"
    }
   ],
   "steps": [
-   "Rôtir pommes de terre et fenouil en morceaux 20 minutes à 200 °C.",
-   "Ajouter le saumon et des rondelles de citron, cuire 12 minutes."
+   "Cuire les linguine.",
+   "Poêler la courgette en lanières avec l'ail, mélanger aux pâtes, zeste et jus de citron.",
+   "Poêler le cabillaud 3 minutes par face."
   ],
-  "notes": "Saumon chez Denner, fenouil chez Lidl.",
-  "createdAt": "2026-12-10T09:00:00Z",
-  "week": "2026-S51",
+  "notes": "Cabillaud chez Migros, courgettes chez Lidl.",
+  "createdAt": "2026-12-17T09:00:00Z",
+  "week": "2026-S52"
+ },
+ "c-vol-au-vent-poulet": {
+  "title": "Vol-au-vent au poulet et champignons",
+  "source": "claude",
+  "type": "weekend",
+  "servings": 2,
+  "prep": 15,
+  "cuisson": 20,
+  "time": "35 min",
+  "tags": [
+   "suisse",
+   "fête"
+  ],
+  "ingredients": [
+   {
+    "q": "2",
+    "n": "vol-au-vent (bouchées à la reine)"
+   },
+   {
+    "q": "300 g",
+    "n": "filet de poulet"
+   },
+   {
+    "q": "200 g",
+    "n": "champignons"
+   },
+   {
+    "q": "2 dl",
+    "n": "crème"
+   },
+   {
+    "q": "1 dl",
+    "n": "bouillon"
+   },
+   {
+    "q": "1 cs",
+    "n": "farine"
+   },
+   {
+    "q": "1",
+    "n": "citron"
+   }
+  ],
+  "steps": [
+   "Dorer le poulet en dés et les champignons.",
+   "Saupoudrer de farine, ajouter bouillon et crème, mijoter 10 minutes, finir au citron.",
+   "Chauffer les croûtes 5 minutes au four et les garnir. Servir avec du riz ou une salade."
+  ],
+  "notes": "Le classique des fêtes en Suisse.",
+  "createdAt": "2026-12-17T09:00:00Z",
+  "week": "2026-S52",
+  "weekend": true
+ },
+ "c-risotto-bolets": {
+  "title": "Risotto aux bolets et parmesan",
+  "source": "claude",
+  "type": "weekend",
+  "servings": 2,
+  "prep": 10,
+  "cuisson": 25,
+  "time": "35 min",
+  "tags": [
+   "italien",
+   "fête"
+  ],
+  "ingredients": [
+   {
+    "q": "200 g",
+    "n": "riz à risotto"
+   },
+   {
+    "q": "20 g",
+    "n": "bolets séchés"
+   },
+   {
+    "q": "1",
+    "n": "échalote"
+   },
+   {
+    "q": "1 dl",
+    "n": "vin blanc"
+   },
+   {
+    "q": "8 dl",
+    "n": "bouillon"
+   },
+   {
+    "q": "40 g",
+    "n": "parmesan"
+   },
+   {
+    "q": "20 g",
+    "n": "beurre"
+   }
+  ],
+  "steps": [
+   "Tremper les bolets 15 minutes, garder l'eau.",
+   "Nacrer le riz avec l'échalote, mouiller au vin puis peu à peu au bouillon et à l'eau des bolets avec les bolets.",
+   "Après 18 minutes, lier au beurre et parmesan."
+  ],
+  "notes": "Bolets séchés à 2.37 chez Migros.",
+  "createdAt": "2026-12-17T09:00:00Z",
+  "week": "2026-S52",
+  "weekend": true
+ },
+ "c-saumon-bio-croute-herbes": {
+  "title": "Saumon en croûte d'herbes, légumes rôtis",
+  "source": "claude",
+  "type": "weekend",
+  "servings": 2,
+  "prep": 15,
+  "cuisson": 25,
+  "time": "40 min",
+  "tags": [
+   "fête",
+   "four"
+  ],
+  "ingredients": [
+   {
+    "q": "2",
+    "n": "portions de saumon"
+   },
+   {
+    "q": "2 cs",
+    "n": "chapelure"
+   },
+   {
+    "q": "2 cs",
+    "n": "herbes hachées"
+   },
+   {
+    "q": "1 cs",
+    "n": "moutarde"
+   },
+   {
+    "q": "400 g",
+    "n": "carottes et brocoli"
+   },
+   {
+    "q": "300 g",
+    "n": "petites pommes de terre"
+   }
+  ],
+  "steps": [
+   "Rôtir pommes de terre et carottes 15 minutes à 200 °C, ajouter le brocoli.",
+   "Badigeonner le saumon de moutarde, couvrir de chapelure aux herbes.",
+   "Cuire le saumon 12 minutes avec les légumes."
+  ],
+  "notes": "Saumon bio chez Lidl.",
+  "createdAt": "2026-12-17T09:00:00Z",
+  "week": "2026-S52",
   "weekend": true
  }
 }

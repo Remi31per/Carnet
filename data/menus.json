@@ -1,109 +1,111 @@
 {
- "week": "2026-S51",
- "label": "Menus du lun. 14.12 au ven. 18.12",
- "intro": "Deux menus au choix pour deux personnes. Courses d'ici mercredi 16.12 pour profiter des actions.",
+ "week": "2026-S52",
+ "label": "Menus du lun. 21.12 au ven. 25.12",
+ "intro": "Semaine de Noël : deux menus au choix pour deux personnes, avec une fondue ou une raclette le 24 et un petit soir de fête le 25. Courses d'ici mardi 22.12 (Lidl) ou mercredi 23.12.",
  "options": [
   {
    "nom": "Menu 1",
-   "theme": "Crème et Méditerranée",
+   "theme": "Noël suisse",
    "midi": [
     {
      "days": "Lun – Mar",
      "when": "cuisiné dim. soir",
-     "recipeId": "moi-poulet-moutarde",
+     "recipeId": "moi-poulet-citron",
      "portions": 4,
-     "tip": "Médaillons de poulet suisses chez Lidl."
+     "tip": "Carottes suisses chez Lidl."
     },
     {
      "days": "Mer – Jeu",
      "when": "cuisiné mar. soir",
-     "recipeId": "c-poulet-fenouil-tagliatelles",
+     "recipeId": "c-fusilli-poulet-bolets",
      "portions": 4,
-     "tip": "Nouvelle idée. Fenouil et tagliatelles chez Lidl."
+     "tip": "Nouvelle idée. Bolets séchés chez Migros."
     },
     {
      "days": "Ven",
-     "when": "cuisiné jeu. soir",
-     "recipeId": "c-elicoidali-thon-olives",
+     "when": "cuisiné mer. soir",
+     "recipeId": "c-riz-cantonais-poulet",
      "portions": 4,
-     "tip": "Nouvelle idée. Elicoidali chez Denner, thon chez Aldi."
+     "tip": "Nouvelle idée. 25.12 férié : se congèle bien si vous mangez ailleurs."
     }
    ],
    "soir": [
     {
      "day": "Lun",
-     "recipeId": "c-medaillons-poulet-fenouil"
+     "recipeId": "c-croquettes-rosti-oeuf"
     },
     {
      "day": "Mar",
-     "recipeId": "c-raclette-wedges"
+     "recipeId": "c-tartines-chevre-miel"
     },
     {
      "day": "Mer",
-     "recipeId": "c-saumon-fume-tresse"
+     "recipeId": "moi-croque"
     },
     {
      "day": "Jeu",
-     "recipeId": "moi-omelette",
-     "tip": "Soir de fournée : vite fait."
+     "recipeId": "moi-fondue",
+     "tip": "Veille de Noël."
     },
     {
      "day": "Ven",
-     "recipeId": "moi-flammekueche"
+     "recipeId": "c-blinis-saumon-fume",
+     "tip": "Noël : un soir de fête sans cuisine."
     }
    ],
-   "note": "Pas de butternut. Légumes : fenouil, courgette, tomates."
+   "note": "Pas de butternut. Légumes : carottes, brocoli, mâche."
   },
   {
    "nom": "Menu 2",
-   "theme": "Courge et Asie",
+   "theme": "Italie de fête",
    "midi": [
     {
      "days": "Lun – Mar",
      "when": "cuisiné dim. soir",
-     "recipeId": "moi-butternut-farcie",
+     "recipeId": "moi-poulet-curry-coco",
      "portions": 4,
-     "tip": "Butternut IP-Suisse à 1.95 chez Denner."
+     "tip": "Carottes suisses chez Lidl."
     },
     {
      "days": "Mer – Jeu",
      "when": "cuisiné mar. soir",
-     "recipeId": "c-poulet-teriyaki-nouilles",
+     "recipeId": "c-penne-arrabbiata-poulet",
      "portions": 4,
-     "tip": "Nouvelle idée. Médaillons de poulet suisses chez Lidl."
+     "tip": "Nouvelle idée. Pâtes et sauce à moitié prix chez Migros."
     },
     {
      "days": "Ven",
-     "when": "cuisiné jeu. soir",
-     "recipeId": "c-hache-chou-fleur-curry",
+     "when": "cuisiné mer. soir",
+     "recipeId": "c-hache-carottes-basmati",
      "portions": 4,
-     "tip": "Nouvelle idée. Chou-fleur chez Denner."
+     "tip": "Nouvelle idée. 25.12 férié : se congèle bien si vous mangez ailleurs."
     }
    ],
    "soir": [
     {
      "day": "Lun",
-     "recipeId": "c-beignets-pdt-salade"
+     "recipeId": "c-girasoli-beurre-parmesan"
     },
     {
      "day": "Mar",
-     "recipeId": "c-tete-moine-planchette"
+     "recipeId": "c-tartines-chevre-miel"
     },
     {
      "day": "Mer",
-     "recipeId": "moi-pain-perdu"
+     "recipeId": "moi-pain-viande-froide"
     },
     {
      "day": "Jeu",
-     "recipeId": "c-saumon-fume-tresse",
-     "tip": "Soir de fournée : rien à cuire."
+     "recipeId": "moi-raclette",
+     "tip": "Veille de Noël. Raclette suisse 1 kg chez Denner."
     },
     {
      "day": "Ven",
-     "recipeId": "moi-tarte-tomates-thon-kzxh"
+     "recipeId": "c-cabillaud-linguine-citron",
+     "tip": "Noël."
     }
    ],
-   "note": "Une seule butternut. Légumes : butternut, poivrons, chou-fleur, carottes."
+   "note": "Pas de butternut. Légumes : carottes, courgettes, tomates cerises."
   }
  ]
 }
