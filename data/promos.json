@@ -604,5 +604,100 @@
    "thon"
   ],
   "until": "jusqu'à épuisement du stock"
+ },
+ "a-pate-feuilletee": {
+  "store": "aldi",
+  "name": "Pâte feuilletée Leisi",
+  "format": "550 g",
+  "price": 3.99,
+  "cat": "Épicerie",
+  "keywords": [
+   "pâte feuilletée"
+  ],
+  "until": "jusqu'à épuisement du stock"
+ },
+ "a-grisons": {
+  "store": "aldi",
+  "name": "Viande des Grisons",
+  "format": "paquet · Suisse",
+  "price": 5.99,
+  "cat": "Charcuterie",
+  "keywords": [
+   "viande séchée",
+   "viande des grisons"
+  ],
+  "until": "jusqu'à épuisement du stock",
+  "origin": "Suisse"
+ },
+ "l-chou-rouge": {
+  "store": "lidl",
+  "name": "Chou rouge suisse",
+  "format": "pièce",
+  "price": 1.49,
+  "cat": "Fruits & légumes",
+  "keywords": [
+   "chou rouge"
+  ],
+  "until": "jusqu'au mar. 22.12",
+  "regular": 1.99,
+  "pct": 25
+ },
+ "l-emmental-rape": {
+  "store": "lidl",
+  "name": "Emmentaler AOP râpé",
+  "format": "250 g",
+  "price": 2.99,
+  "cat": "Fromages",
+  "keywords": [
+   "fromage râpé",
+   "emmental",
+   "gruyère râpé"
+  ],
+  "until": "jusqu'au mar. 22.12",
+  "regular": 3.49,
+  "pct": 14
+ },
+ "d-creme-fraiche": {
+  "store": "denner",
+  "name": "Crème fraîche Denner",
+  "format": "500 g",
+  "price": 4.45,
+  "cat": "Produits laitiers",
+  "keywords": [
+   "crème fraîche",
+   "crème"
+  ],
+  "until": "jusqu'au mer. 23.12",
+  "regular": 5.6,
+  "pct": 21
+ },
+ "m-oeufs": {
+  "store": "migros",
+  "name": "Œufs Migros",
+  "format": "18 pièces",
+  "price": 5.95,
+  "cat": "Produits laitiers",
+  "keywords": [
+   "œufs",
+   "œuf"
+  ],
+  "until": "jusqu'au jeu. 24.12",
+  "regular": 7.56,
+  "pct": 21,
+  "condition": "Migros Vaud"
+ },
+ "m-gnocchi": {
+  "store": "migros",
+  "name": "Gnocchi de pommes de terre Garofalo",
+  "format": "500 g",
+  "price": 3.22,
+  "cat": "Pâtes & riz",
+  "keywords": [
+   "gnocchi"
+  ],
+  "until": "jusqu'au jeu. 24.12",
+  "regular": 4.95,
+  "pct": 35,
+  "condition": "Migros Vaud"
  }
 }
